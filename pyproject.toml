@@ -1,0 +1,10 @@
+[project]
+name = "image-hosting-server"
+version = "0.2.0"
+description = "Сервис для просмотра и хранения картинок (Python backend + Nginx + Docker)"
+requires-python = ">=3.12"
+dependencies = [
+    "multipart>=1.3.0",
+    "python-dotenv>=1.0.1",
+    "Pillow>=10.4.0",
+]
